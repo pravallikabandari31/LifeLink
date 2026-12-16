@@ -4,3 +4,8 @@ target/
 *.iml
 .env
 *.log
+
+backend/Lifelink/target/
+backend/Lifelink/error.txt
+
+backend/Lifelink/.git-backup/
